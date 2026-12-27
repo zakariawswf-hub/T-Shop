@@ -270,3 +270,41 @@ footer > div:last-child {
         height: 160px !important;
     }
 }
+
+/* فرض التجاوب النهائي للهيدر على الموبايل والتابلت */
+@media (max-width: 768px) {
+    .top-bar {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        padding: 10px !important;
+        gap: 10px !important;
+        min-height: auto !important;
+    }
+    .top-bar img {
+        height: 44px !important;
+        width: auto !important;
+    }
+    .top-bar ul {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        width: 100% !important;
+        gap: 6px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    .top-bar ul li {
+        width: auto !important;
+        flex: 0 0 auto !important;
+    }
+    .top-bar ul li a {
+        display: inline-block !important;
+        font-size: 13px !important;
+        padding: 6px 10px !important;
+        background-color: rgba(255, 255, 255, 0.1) !important;
+    }
+}
